@@ -1,0 +1,37 @@
+
+:root {
+    --inca-yellow: #FFD100;
+    --inca-blue: #004588;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+.navbar {
+    background-color: var(--inca-blue) !important;
+}
+.navbar-brand, .nav-link {
+    color: var(--inca-yellow) !important;
+    font-weight: bold;
+}
+.nav-link.active {
+    border-bottom: 2px solid var(--inca-yellow);
+}
+
+.btn-inca {
+    background-color: var(--inca-yellow);
+    color: var(--inca-blue);
+    font-weight: bold;
+    border: none;
+}
+.btn-inca:hover {
+    background-color: #e6bc00;
+    color: var(--inca-blue);
+}
+
+footer {
+    background-color: var(--inca-blue);
+    color: white;
+}
